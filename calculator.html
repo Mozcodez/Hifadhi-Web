@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="calu.css">
+        <title>Hifadhi-Calculator</title>
+    </head>
+    <body>
+        <h1>HIFADHI CALCULATOR <img class="good" src="calculator.png" alt="calculator image"></h1>
+        <P class="say">Your savings companion</P>
+        <p>This is a simple calculator that enables your to save for a goal</p>
+       
+        
+        <div class="calculator">
+            <form>
+                <label for="goal">Financial Goal:</label>
+                <input type="text" id="goal" name="goal"><br><br>
+                
+                <label for="amount">Amount to Save:</label>
+                <input type="number" id="amount" name="amount"><br><br>
+                
+                <label for="months">Time Frame (in months):</label>
+                <input type="number" id="months" name="months"><br><br>
+                
+                <input type="button" value="Calculate Monthly Savings" onclick="calculateSavings()">
+            </form>
+            
+            <h2 id="result"></h2>
+        </div>
+
+            <div class="script">
+             <script>
+                function calculateSavings() {
+                    var amount = document.getElementById("amount").value;
+                    var months = document.getElementById("months").value;
+                    
+                    if(amount > 0 && months > 0) {
+                        var monthlySavings = amount / months;
+                        document.getElementById("result").innerText = "You need to save Tsh " + monthlySavings.toFixed(2) + " per month to reach your goal.";
+                    } else {
+                        document.getElementById("result").innerText = "Please enter valid amounts.";
+                    }
+                }
+              </script>
+            </div>    
+                 
+    </body>
+</html>

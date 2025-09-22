@@ -1,0 +1,43 @@
+body {
+    background-color: #F5E6D3;
+
+}
+h1 {
+   text-align: center;
+    position: relative;
+    bottom: 18px;
+    border:  solid black ;
+    border-radius: 12px;
+    margin: 19px;
+    padding: 0px;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+     overflow: hidden;
+  background-color: #333333;
+  position: sticky;
+    top: 0;
+    width: 100%;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+div.topnav {
+  position: sticky;
+    top: 0;
+}
